@@ -1,7 +1,7 @@
 ---
 title: "Upgrading RKE2 Without Downtime: A Step-by-Step Guide"
 date: 2026-10-05 09:00:00 +0800
-categories: [Kubernetes, RKE2]
+categories: [Kubernetes]
 tags: [rke2, airgap, upgrade, harbor, containerd, drain, sles]
 mermaid: true
 ---
