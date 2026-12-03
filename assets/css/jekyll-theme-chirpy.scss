@@ -13,202 +13,196 @@
 ';
 
 /* ------------------------------------------------------------------
- * Deep Berry + Vanilla Cloud palette
+ * Black + gray palette with acid lime / hot coral accents
  * Overrides Chirpy's color variables for both light and dark modes.
+ * Dark (default): black page, gray surfaces. Light: white page, gray text.
  * ------------------------------------------------------------------ */
 
-$berry: #6b1e46;
-$berry-deep: #4a1230;
-$berry-soft: #9c4a74;
-$berry-light: #e3a6c4;
-$vanilla: #f7f0e3;
-$vanilla-light: #fbf7ef;
-$vanilla-dark: #ede2cf;
+/* Accents (dark mode): acid lime + hot coral */
+$lime: #c8f051;
+$coral: #ff6a4d;
 
-@mixin berry-vanilla-light {
+@mixin mono-light {
   /* Framework */
-  --main-bg: #{$vanilla-light};
-  --main-border-color: #{$vanilla-dark};
+  --main-bg: #f4f4f4;
+  --main-border-color: #dcdcdc;
 
   /* Text */
-  --text-color: #3a2630;
-  --text-muted-color: #7a6470;
-  --heading-color: #{$berry-deep};
-  --label-color: #6a4a5a;
-  --blockquote-border-color: #{$berry-light};
-  --blockquote-text-color: #7a6470;
-  --link-color: #{$berry};
-  --link-underline-color: #{$berry-light};
-  --button-bg: #{$vanilla-light};
-  --btn-border-color: #{$vanilla-dark};
-  --checkbox-checked-color: #{$berry};
-  --menu-bg: #{$vanilla-light};
-  --menu-highlight-bg: rgb(107 30 70 / 8%);
-
-  /* Sidebar: deep berry panel with vanilla text */
-  --sidebar-bg: #{$berry};
-  --sidebar-border-color: #{$berry-deep};
-  --site-title-color: #{$vanilla};
-  --site-subtitle-color: rgb(247 240 227 / 75%);
-  --sidebar-muted-color: rgb(247 240 227 / 78%);
-  --sidebar-active-color: #ffffff;
-  --sidebar-hover-bg: rgb(247 240 227 / 12%);
-  --sidebar-btn-bg: rgb(247 240 227 / 10%);
-  --sidebar-btn-color: #{$vanilla};
-  --avatar-border-color: #{$vanilla};
-
-  /* Topbar */
-  --topbar-bg: rgb(251 247 239 / 82%);
-  --topbar-text-color: #{$berry-deep};
-  --search-border-color: #{$vanilla-dark};
-  --search-icon-color: #{$berry-soft};
-  --input-focus-border-color: #{$berry-soft};
-
-  /* Home / posts */
-  --post-list-text-color: #6a5560;
-  --btn-paginator-hover-color: #{$vanilla};
-  --toc-highlight: #{$berry};
-  --btn-share-hover-color: #{$berry};
-  --card-bg: #fffdf8;
-  --card-hover-bg: #{$vanilla};
-  --card-shadow:
-    rgb(74 18 48 / 6%) 0 2px 6px 0, rgb(237 226 207 / 70%) 0 0 0 1px;
-  --footnote-target-bg: #f6e4ec;
-  --tb-odd-bg: #f9f3e8;
-  --tb-border-color: #{$vanilla-dark};
-
-  /* Tags, categories, archive */
-  --tag-border: #{$vanilla-dark};
-  --tag-hover: #f0dde6;
-  --search-tag-bg: #{$vanilla};
-  --categories-hover-bg: #{$vanilla};
-  --categories-icon-hover-color: #{$berry};
-  --timeline-node-bg: #{$berry-soft};
-  --timeline-year-dot-color: #{$vanilla-light};
-
-  /* Code */
-  --highlight-bg-color: #f4ecdd;
-  --language-border-color: #{$vanilla-dark};
-  --inline-code-bg: rgb(107 30 70 / 7%);
-  --highlighter-rouge-color: #{$berry};
-
-  .highlight,
-  .highlight .w {
-    background-color: #f4ecdd;
-  }
-
-  /* Glass UI */
-  --glass-bg: rgb(255 253 248 / 58%);
-  --glass-bg-strong: rgb(255 253 248 / 78%);
-  --glass-bg-soft: rgb(255 253 248 / 35%);
-  --glass-border: rgb(255 255 255 / 65%);
-  --glass-shadow:
-    0 8px 30px rgb(74 18 48 / 8%), inset 0 1px 0 rgb(255 255 255 / 55%);
-  --glass-blur: 18px;
-  --page-bg: #{$vanilla-light};
-  --blob-1: rgb(156 74 116 / 34%);
-  --blob-2: rgb(237 214 178 / 85%);
-  --blob-3: rgb(227 166 196 / 48%);
-  --blob-4: rgb(247 232 205 / 90%);
-}
-
-@mixin berry-vanilla-dark {
-  /* Framework */
-  --main-bg: #1c1016;
-  --mask-bg: #3a2430;
-  --main-border-color: #33202a;
-
-  /* Text */
-  --text-color: #e2d6c4;
-  --text-muted-color: #a8949e;
-  --heading-color: #{$vanilla};
-  --label-color: #c9b6bf;
-  --blockquote-border-color: #{$berry-soft};
-  --blockquote-text-color: #a8949e;
-  --link-color: #{$berry-light};
-  --link-underline-color: #7a3a5c;
-  --button-bg: #24141d;
-  --btn-border-color: #3a2430;
-  --checkbox-checked-color: #{$berry-light};
-  --menu-bg: #24141d;
+  --text-color: #2b2b2b;
+  --text-muted-color: #6b6b6b;
+  --heading-color: #111111;
+  --label-color: #555555;
+  --blockquote-border-color: #c4c4c4;
+  --blockquote-text-color: #6b6b6b;
+  --link-color: #333333;
+  --post-title-hover-color: #000000;
+  --link-underline-color: #9a9a9a;
+  --button-bg: #ffffff;
+  --btn-border-color: #d4d4d4;
+  --checkbox-checked-color: #333333;
+  --menu-bg: #ffffff;
+  --menu-highlight-bg: rgb(0 0 0 / 6%);
 
   /* Sidebar */
-  --sidebar-bg: #2a1420;
-  --sidebar-border-color: #3a1d2d;
-  --site-title-color: #{$vanilla};
-  --site-subtitle-color: rgb(247 240 227 / 65%);
-  --sidebar-muted-color: rgb(247 240 227 / 65%);
-  --sidebar-active-color: #{$vanilla};
-  --sidebar-hover-bg: rgb(227 166 196 / 10%);
-  --sidebar-btn-bg: #33192a;
-  --sidebar-btn-color: #{$berry-light};
-  --avatar-border-color: #{$berry-soft};
+  --sidebar-bg: #1a1a1a;
+  --sidebar-border-color: #000000;
+  --site-title-color: #f2f2f2;
+  --site-subtitle-color: rgb(255 255 255 / 70%);
+  --sidebar-muted-color: rgb(255 255 255 / 70%);
+  --sidebar-active-color: #ffffff;
+  --sidebar-hover-bg: rgb(255 255 255 / 10%);
+  --sidebar-btn-bg: rgb(255 255 255 / 8%);
+  --sidebar-btn-color: #f2f2f2;
+  --avatar-border-color: #d4d4d4;
 
   /* Topbar */
-  --topbar-bg: rgb(28 16 22 / 78%);
-  --topbar-text-color: #{$vanilla-dark};
-  --search-border-color: #3a2430;
-  --search-icon-color: #{$berry-soft};
-  --input-focus-border-color: #{$berry-soft};
+  --topbar-bg: #ffffff;
+  --topbar-text-color: #111111;
+  --search-border-color: #d4d4d4;
+  --search-icon-color: #6b6b6b;
+  --input-focus-border-color: #6b6b6b;
 
   /* Home / posts */
-  --btn-paginator-hover-color: #2a1420;
-  --toc-highlight: #{$berry-light};
-  --btn-share-hover-color: #{$berry-light};
-  --card-bg: #24141d;
-  --card-hover-bg: #2e1925;
-  --card-header-bg: #2a1420;
-  --tb-odd-bg: #22131b;
-  --tb-border-color: #3a2430;
+  --post-list-text-color: #555555;
+  --btn-paginator-hover-color: #eaeaea;
+  --toc-highlight: #111111;
+  --btn-share-hover-color: #111111;
+  --card-bg: #ffffff;
+  --card-hover-bg: #f0f0f0;
+  --card-shadow: none;
+  --footnote-target-bg: #e8e8e8;
+  --tb-odd-bg: #f7f7f7;
+  --tb-border-color: #dcdcdc;
 
   /* Tags, categories, archive */
-  --tag-border: #3a2430;
-  --tag-hover: #3a2430;
-  --search-tag-bg: #2a1420;
-  --categories-hover-bg: #2a1420;
-  --categories-icon-hover-color: #{$berry-light};
-  --timeline-node-bg: #{$berry-soft};
+  --tag-border: #d4d4d4;
+  --tag-hover: #e6e6e6;
+  --search-tag-bg: #eeeeee;
+  --categories-hover-bg: #eeeeee;
+  --categories-icon-hover-color: #111111;
+  --timeline-node-bg: #9a9a9a;
+  --timeline-year-dot-color: #f4f4f4;
 
   /* Code */
-  --highlight-bg-color: #160c12;
-  --inline-code-bg: rgb(227 166 196 / 10%);
-  --highlighter-rouge-color: #{$berry-light};
+  --highlight-bg-color: #ececec;
+  --language-border-color: #dcdcdc;
+  --inline-code-bg: rgb(0 0 0 / 6%);
+  --highlighter-rouge-color: #333333;
 
   .highlight,
   .highlight .w {
-    background-color: #160c12;
+    background-color: #ececec;
   }
 
-  /* Glass UI */
-  --glass-bg: rgb(36 20 29 / 55%);
-  --glass-bg-strong: rgb(36 20 29 / 78%);
-  --glass-bg-soft: rgb(36 20 29 / 30%);
-  --glass-border: rgb(227 166 196 / 13%);
-  --glass-shadow:
-    0 10px 34px rgb(0 0 0 / 35%), inset 0 1px 0 rgb(247 240 227 / 5%);
-  --glass-blur: 20px;
-  --page-bg: #1c1016;
-  --blob-1: rgb(107 30 70 / 55%);
-  --blob-2: rgb(74 18 48 / 65%);
-  --blob-3: rgb(156 74 116 / 30%);
-  --blob-4: rgb(247 240 227 / 6%);
+  /* Surfaces (flat, no blur) */
+  --glass-bg: #ffffff;
+  --glass-bg-strong: #ffffff;
+  --glass-bg-soft: #fafafa;
+  --glass-border: #dcdcdc;
+  --glass-shadow: none;
+  --glass-blur: 0px;
+  --page-bg: #f4f4f4;
+}
+
+@mixin mono-dark {
+  /* Framework */
+  --main-bg: #1b1c20;
+  --mask-bg: #33343b;
+  --main-border-color: #33343b;
+
+  /* Text */
+  --text-color: #d0d0d0;
+  --text-muted-color: #8c8c8c;
+  --heading-color: #f2f2f2;
+  --label-color: #a6a6a6;
+  --blockquote-border-color: #{$coral};
+  --blockquote-text-color: #8c8c8c;
+  --link-color: #{$lime};
+  --post-title-hover-color: #{$lime};
+  --link-underline-color: #{$coral};
+  --button-bg: #24252b;
+  --btn-border-color: #3d3e46;
+  --checkbox-checked-color: #{$lime};
+  --menu-bg: #24252b;
+  --menu-highlight-bg: rgb(200 240 81 / 12%);
+
+  /* Sidebar */
+  --sidebar-bg: #202126;
+  --sidebar-border-color: #33343b;
+  --site-title-color: #f2f2f2;
+  --site-subtitle-color: rgb(255 255 255 / 60%);
+  --sidebar-muted-color: rgb(255 255 255 / 60%);
+  --sidebar-active-color: #ffffff;
+  --sidebar-hover-bg: rgb(255 255 255 / 8%);
+  --sidebar-btn-bg: #2a2b31;
+  --sidebar-btn-color: #d0d0d0;
+  --avatar-border-color: #{$lime};
+
+  /* Topbar */
+  --topbar-bg: #26272d;
+  --topbar-text-color: #e0e0e0;
+  --search-border-color: #3d3e46;
+  --search-icon-color: #{$lime};
+  --input-focus-border-color: #{$lime};
+
+  /* Home / posts */
+  --post-list-text-color: #a6a6a6;
+  --btn-paginator-hover-color: #2a2b31;
+  --toc-highlight: #{$lime};
+  --btn-share-hover-color: #{$lime};
+  --card-bg: #24252b;
+  --card-hover-bg: #2a2b31;
+  --card-header-bg: #2a2b31;
+  --card-shadow: none;
+  --footnote-target-bg: rgb(255 106 77 / 15%);
+  --tb-odd-bg: #202126;
+  --tb-border-color: #33343b;
+
+  /* Tags, categories, archive */
+  --tag-border: #3d3e46;
+  --tag-hover: rgb(200 240 81 / 14%);
+  --search-tag-bg: #2a2b31;
+  --categories-hover-bg: #2a2b31;
+  --categories-icon-hover-color: #{$lime};
+  --timeline-node-bg: #{$coral};
+  --timeline-year-dot-color: #1b1c20;
+
+  /* Code */
+  --highlight-bg-color: #15161a;
+  --language-border-color: #33343b;
+  --inline-code-bg: rgb(200 240 81 / 9%);
+  --highlighter-rouge-color: #{$lime};
+
+  .highlight,
+  .highlight .w {
+    background-color: #15161a;
+  }
+
+  /* Surfaces (flat, no blur) */
+  --glass-bg: #24252b;
+  --glass-bg-strong: #2a2b31;
+  --glass-bg-soft: #202126;
+  --glass-border: #33343b;
+  --glass-shadow: none;
+  --glass-blur: 0px;
+  --page-bg: #1b1c20;
 }
 
 :root[data-bs-theme='light'] {
-  @include berry-vanilla-light;
+  @include mono-light;
 }
 
 :root[data-bs-theme='dark'] {
-  @include berry-vanilla-dark;
+  @include mono-dark;
 }
 
 :root:not([data-bs-theme]) {
   @media (prefers-color-scheme: light) {
-    @include berry-vanilla-light;
+    @include mono-light;
   }
 
   @media (prefers-color-scheme: dark) {
-    @include berry-vanilla-dark;
+    @include mono-dark;
   }
 }
 
@@ -222,7 +216,7 @@ $vanilla-dark: #ede2cf;
   --bs-btn-active-color: var(--main-bg);
   --bs-btn-active-bg: var(--link-color);
   --bs-btn-active-border-color: var(--link-color);
-  --bs-btn-focus-shadow-rgb: 107, 30, 70;
+  --bs-btn-focus-shadow-rgb: 200, 240, 81;
 }
 
 /* ==================================================================
@@ -255,7 +249,7 @@ $topbar-max-width: 1280px;
   @extend %glass;
 }
 
-/* --- Background blobs --- */
+/* --- Plain page background --- */
 
 html {
   background-color: var(--page-bg, var(--main-bg));
@@ -263,52 +257,6 @@ html {
 
 body {
   background: transparent;
-}
-
-.glass-bg {
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  overflow: hidden;
-  pointer-events: none;
-
-  .blob {
-    position: absolute;
-    border-radius: 50%;
-    filter: blur(90px);
-  }
-
-  .blob-1 {
-    width: 46vmax;
-    height: 46vmax;
-    top: -14vmax;
-    left: -10vmax;
-    background: var(--blob-1);
-  }
-
-  .blob-2 {
-    width: 40vmax;
-    height: 40vmax;
-    top: 8vmax;
-    right: -12vmax;
-    background: var(--blob-2);
-  }
-
-  .blob-3 {
-    width: 38vmax;
-    height: 38vmax;
-    bottom: -16vmax;
-    left: 18vmax;
-    background: var(--blob-3);
-  }
-
-  .blob-4 {
-    width: 30vmax;
-    height: 30vmax;
-    bottom: 4vmax;
-    right: 10vmax;
-    background: var(--blob-4);
-  }
 }
 
 /* --- Remove sidebar + panel; one centred column --- */
@@ -425,7 +373,7 @@ body {
     &:hover,
     &.active {
       color: var(--link-color);
-      background-color: var(--menu-highlight-bg, rgb(156 74 116 / 12%));
+      background-color: var(--menu-highlight-bg, rgb(128 128 128 / 12%));
     }
 
     &.active {
@@ -454,7 +402,7 @@ body {
 
     &:hover {
       color: var(--link-color);
-      background-color: var(--menu-highlight-bg, rgb(156 74 116 / 12%));
+      background-color: var(--menu-highlight-bg, rgb(128 128 128 / 12%));
     }
   }
 
@@ -525,7 +473,7 @@ body {
         &:hover,
         &:active,
         &.active {
-          background-color: var(--menu-highlight-bg, rgb(156 74 116 / 12%));
+          background-color: var(--menu-highlight-bg, rgb(128 128 128 / 12%));
         }
 
         &.active {
@@ -624,7 +572,6 @@ body {
 /* --- Glass surfaces --- */
 
 main > article,
-#post-list .card,
 #search-results > article {
   @extend %glass;
 
@@ -693,73 +640,67 @@ main > article > header h1,
   }
 
   .card {
-    transition:
-      background-color 0.2s ease,
-      transform 0.2s ease;
-
-    &:hover {
-      background: var(--glass-bg-strong);
-      transform: translateY(-1px);
-    }
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
 
     .post-preview {
       background: none;
+      box-shadow: none;
+
+      &::before {
+        display: none;
+      }
     }
 
     .card-body {
-      flex-direction: row !important;
-      align-items: center;
-      gap: 1rem;
-      padding: 0.85rem 1.25rem;
+      padding: 0.45rem 0.25rem;
 
       .card-title {
-        flex: 1 1 auto;
-        min-width: 0;
         margin: 0 !important;
         font-size: 1.05rem;
+        transition:
+          color 0.2s ease,
+          text-decoration-color 0.2s ease;
+
+        /* Arrow that slides in on hover to show the row is a link */
+        &::after {
+          content: '→';
+          display: inline-block;
+          margin-left: 0.5rem;
+          color: var(--link-underline-color);
+          opacity: 0;
+          transform: translateX(-6px);
+          transition:
+            opacity 0.2s ease,
+            transform 0.2s ease;
+        }
+      }
+
+      &:hover .card-title {
+        /* !important beats Chirpy's own `color: var(--heading-color) !important` */
+        color: var(--post-title-hover-color) !important;
+        text-decoration: underline;
+        text-decoration-color: var(--link-underline-color);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 4px;
+
+        &::after {
+          opacity: 1;
+          transform: translateX(0);
+        }
       }
 
       .card-text {
         display: none !important;
       }
-
-      .post-meta {
-        flex: 0 0 auto !important;
-        align-items: center !important;
-        white-space: nowrap;
-        font-size: 0.82rem;
-
-        > div:first-child {
-          display: flex;
-          align-items: center;
-        }
-
-        .categories {
-          margin: 0;
-        }
-      }
     }
   }
 
   @media (max-width: 575.98px) {
-    .card .card-body {
-      padding: 0.75rem 1rem;
-      gap: 0.6rem;
-
-      .card-title {
-        font-size: 0.98rem;
-      }
-
-      .post-meta {
-        .fa-folder-open,
-        .categories {
-          display: none;
-        }
-
-        .pin span {
-          display: none;
-        }
-      }
+    .card .card-body .card-title {
+      font-size: 0.98rem;
     }
   }
 }
@@ -857,12 +798,10 @@ main > article:has(.term-window) {
   margin: 2rem 0 1rem;
   border-radius: 12px;
   overflow: hidden;
-  color: #ebe0cf;
-  background: rgb(24 12 19 / 82%);
-  border: 1px solid rgb(227 166 196 / 18%);
-  box-shadow:
-    0 24px 60px rgb(40 10 26 / 35%),
-    inset 0 1px 0 rgb(247 240 227 / 6%);
+  color: #e0e0e0;
+  background: #15161a;
+  border: 1px solid #33343b;
+  box-shadow: none;
   -webkit-backdrop-filter: blur(18px) saturate(140%);
   backdrop-filter: blur(18px) saturate(140%);
   font-family:
@@ -876,8 +815,8 @@ main > article:has(.term-window) {
     align-items: center;
     gap: 8px;
     padding: 0.65rem 0.9rem;
-    background: rgb(247 240 227 / 5%);
-    border-bottom: 1px solid rgb(247 240 227 / 7%);
+    background: rgb(255 255 255 / 5%);
+    border-bottom: 1px solid rgb(255 255 255 / 7%);
   }
 
   .term-dot {
@@ -904,7 +843,7 @@ main > article:has(.term-window) {
     left: 50%;
     transform: translateX(-50%);
     font-size: 0.78rem;
-    color: rgb(235 224 207 / 60%);
+    color: rgb(224 224 224 / 60%);
     white-space: nowrap;
   }
 
@@ -922,7 +861,7 @@ main > article:has(.term-window) {
 
   .term-out {
     margin-bottom: 0.75rem;
-    color: #d9cbbb;
+    color: #cfcfcf;
   }
 
   .term-nowrap {
@@ -934,31 +873,31 @@ main > article:has(.term-window) {
   }
 
   .term-prompt {
-    color: #e3a6c4;
+    color: #{$lime};
     font-weight: 600;
 
     .term-path {
-      color: #f7f0e3;
+      color: #f2f2f2;
     }
 
     .term-sigil {
-      color: rgb(235 224 207 / 55%);
+      color: rgb(224 224 224 / 55%);
       margin-right: 0.5em;
     }
   }
 
   .term-cmd {
-    color: #fbf7ef;
+    color: #ffffff;
   }
 
   .term-dir {
-    color: #e3a6c4;
+    color: #{$coral};
     font-weight: 600;
     white-space: nowrap;
   }
 
   .term-head {
-    color: rgb(235 224 207 / 55%);
+    color: rgb(224 224 224 / 55%);
   }
 
   .term-ok {
@@ -966,8 +905,8 @@ main > article:has(.term-window) {
   }
 
   a {
-    color: #f2c9dc;
-    border-bottom: 1px dashed rgb(227 166 196 / 50%);
+    color: #{$lime};
+    border-bottom: 1px dashed rgb(255 106 77 / 60%);
     text-decoration: none;
 
     &:hover {
@@ -981,7 +920,7 @@ main > article:has(.term-window) {
     width: 0.6em;
     height: 1.1em;
     vertical-align: text-bottom;
-    background: #e3a6c4;
+    background: #{$lime};
     animation: term-blink 1.05s steps(1) infinite;
   }
 }
@@ -1017,9 +956,6 @@ main > article:has(.term-window) {
     }
   }
 
-  #post-list .card:hover {
-    transform: none;
-  }
 }
 
 @media (max-width: 575.98px) {
