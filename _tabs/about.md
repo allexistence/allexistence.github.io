@@ -15,7 +15,7 @@ order: 4
   </div>
   <div class="term-body">
     <div class="term-line" style="--i:0">{{ prompt }}<span class="term-cmd">whoami</span></div>
-    <div class="term-out" style="--i:1">Rishabh — Senior Platform Engineer at Srijan: A Material+ Company, Singapore</div>
+    <div class="term-out" style="--i:1">Rishabh — Senior Platform Engineer @ Srijan </div>
     <div class="term-line" style="--i:2">{{ prompt }}<span class="term-cmd">cat about.txt</span></div>
     <div class="term-out" style="--i:3">I write about platform engineering, Kubernetes, and AI/ML infrastructure. This blog is where I dig into the layers — depth over abstraction. Expect hands-on notes from real upgrades, migrations and outages.</div>
     <div class="term-line" style="--i:4">{{ prompt }}<span class="term-cmd">ls ~/stack/*</span></div>
